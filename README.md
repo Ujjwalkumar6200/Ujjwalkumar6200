@@ -2,7 +2,7 @@
 
 ### Software Engineer | Backend Developer | LeetCode Knight
 
-I build **reliable, fault-tolerant backend systems** with Node.js, Express.js and MongoDB, and I like understanding how things work under the hood: **concurrency, race conditions, database consistency and API design**.
+I build **reliable, fault-tolerant backend systems** with Node.js , Express.js and MongoDB, and I like understanding how things work under the hood: **concurrency, race conditions, database consistency and API design**.
 
 🎓 B.Tech CSE, Galgotias University &nbsp;|&nbsp; 🏆 LeetCode Knight, **1910+ rating (top 4%)** &nbsp;|&nbsp; 🧠 **1000+ DSA problems** &nbsp;|&nbsp; 👨‍🏫 Mentored **70+ students**
 
